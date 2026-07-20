@@ -1,0 +1,686 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family:"Montserrat", sans-serif;
+}
+.hero-containt span{
+    color: red ;
+    font-family:"Roboto Slab", serif; 
+    font-weight: bold;
+    size: 20px;
+}
+header{
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+nav div{
+ display: flex;
+ justify-content: space-between; 
+ background-color: black;
+ padding: 10px 30px;  
+ align-items:center;
+}
+ul{
+    display: flex;
+    gap: 50px;
+    list-style: none;
+}
+nav a{
+    text-decoration: none;
+    color: white;
+}
+nav h2{
+color: white;
+}
+nav a:hover{
+    color: rgba(178, 49, 49, 0.773);
+}
+nav li:last-child a{
+    background-color: rgb(64, 0, 255);
+    padding:  6px 12px;
+    border-radius: 10px;
+}
+nav li:last-child a:hover{
+    background-color: rgb(191, 255, 0);
+}
+nav a.active{
+    color: rgb(255, 55, 0);
+    border-bottom: 2px solid red;
+    font-weight: bold;
+}
+.hero{
+    height: 90vh;
+    background-image: url(image/zudi.png);
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    color: white;
+}
+.hero button{
+    margin-top: 1px;
+    padding: 12px 20px;
+    background-color: rgba(255, 0, 0, 0.988);
+    border: none;
+    border-radius: 10px;
+    color: rgb(225, 228, 226);
+    cursor: pointer;
+}
+
+.hero button:hover{
+    background-color: brown;
+    color: black;
+}
+.video_section{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    gap: 20px;
+    background:black;
+}
+.video_text{
+    flex: 1;
+}
+.video_box{
+    flex: 1;
+}
+.video_box video{
+    width: 750px;
+    border-radius: 25px;
+}
+.video_text p{
+color: red;
+    font-size: 20px;
+    padding: 12px;
+    text-align: center;
+    box-shadow: 5px 7px 4px rgb(191, 255, 0);
+}
+.video_text h2{
+    font-size: 20px;
+   color: rgba(29, 224, 224, 0.711);
+}
+.about_section {
+    text-align: center;
+    padding: 60px 30px;
+    background-color: black;
+}
+.about_section h2{
+    font-size: 32px;
+    margin-bottom: 20px;
+    color:red;
+    /* text-shadow: 10px 5px 3px bisque ; */
+}
+.about_section p{
+    max-width: 900px;
+    font-size: 20px;
+    color: white;
+    line-height: 1.7;
+    margin: auto;
+    box-shadow: 2px 4px 5px black;
+}
+/* home page */
+
+
+
+.head{
+    text-align: center;
+    margin-top: 30px;
+    font-size: 40px;
+    font-weight: bold;
+}
+.collection{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 40px;
+    padding: 20px;
+    background-color: whitesmoke;
+}
+.our-collect{
+  background-color: rgb(241, 238, 238);
+  box-shadow: 9px 9px 30px rgb(68, 67, 67);
+  text-align: center;
+  border-radius: 10px;
+  padding: 15px;
+}
+.our-collect img{
+    height:400px;
+    object-fit: cover;
+}
+.our-collect span{
+    color: red;
+}
+.our-collect:hover{
+    transform: translateY(-10px);
+    box-shadow: 0px 2px 4px black;
+}
+.category-list{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin: 30px 0;
+}
+
+.icons-box{
+    width: 120px;
+    text-align: center;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.icons-box img{
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid #e9e9e9;
+    padding: 5px;
+    transition: 0.3s ease;
+}
+
+.icons-box p{
+    margin-top: 12px;
+}
+
+.icons-box a{
+    text-decoration: none;
+    color: #000;
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.icons-box:hover img{
+    border-color: #c1121f;
+    transform: scale(1.1);
+}
+
+.icons-box:hover a{
+    color: #c1121f;
+}
+/* pants */
+.dr_pants{
+ background: white;
+ padding: 10px;
+ margin-top: 10px;
+ text-align: center;
+}
+.dr_pants h2{
+    text-decoration-line: underline;
+    font-size: 28px;
+    font-weight: bold;
+}
+.dr_pants p{
+    margin-top: 4px;
+    font-size: 20px;
+    font-style: oblique;
+}
+.Drs_Pants{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 40px;
+    padding: 20px;
+    background: wheat;
+}
+.pants{
+    background: white;
+    box-shadow: 2px 4px 5px 6px white;
+    text-align: center;
+    border-radius: 10px;
+    padding: 10px;
+}
+.pants img{
+    height: 400px;
+    object-fit: cover;
+}
+.pants:hover{
+    transform: translateY(-10px);
+    box-shadow: 0px 2px 4px black;
+}
+.pants span{
+    color: green;
+}
+.pants p{
+    font-weight: bold;
+    font-size: 20px;
+}
+/* girls */
+.Lady_collection{
+    text-align: center;
+    padding: 20px;
+}
+.Lady_collection h2{
+    text-decoration-line:underline;
+    font-weight: bold;
+    font-size: 30px;
+}
+.Lady_collection p{
+    margin-top: 7px;
+    font-style: oblique;
+    font-weight: bolder;
+    font-size: 21px;    
+}
+.lady{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 50px;
+    padding: 20px;
+    background:rgb(193, 49, 49);
+}
+.fresh_coll{
+    background:wheat;
+    box-shadow: 2px 5px 4px white;
+    text-align: center;
+    border-radius: 30px;
+    padding: 9px;
+    gap: 10px;
+    /* transition: 0.3s; */
+}
+.fresh_coll img{
+    height: 400px;
+    object-fit: cover;
+}
+.fresh_coll:hover {
+    transform: translateY(-8px);
+    box-shadow: 0px 2px 4px black;   
+}
+.fresh_coll p{
+     font-weight: bold;
+    font-size: 20px;
+}
+.fresh_coll span{
+    color: rgb(43, 164, 43);
+}
+/* Mens */
+.Mens_Fashion{
+    text-align: center;
+    padding: 20px;
+    /* background: red; */
+}
+.Mens_Fashion h2{
+    font-weight: bold;
+    text-decoration-line: underline;
+}
+.Mens_Fashion p{
+    font-size: 20px;
+    font-weight: bold;
+    font-style: italic;
+    color: red;
+    padding-bottom: 10px;
+}
+.Men_list{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    padding: 20px;
+    gap: 30px;
+    background: rgb(56, 49, 49);
+    border-radius: 10px;
+}
+.Mens_cloth{
+    background: white;
+    box-sizing: 2px 4px 5px black;
+    text-align: center;
+    padding:20px;
+    border-radius: 30px;
+}
+.Mens_cloth img{
+    object-fit: cover;
+    height :400px;
+}
+.Mens_cloth:hover{
+    transform:translatey(-8px);
+    box-shadow: 0px 2px 4px red;
+}
+.Mens_cloth p{
+    font-style: normal;
+    color: black;
+}
+.Mens_cloth:hover p {
+    color:rgb(162, 54, 54);
+}
+.Mens_cloth span{
+    color: green;
+}
+/* kids fashion */
+.Kids_Fashion{
+     text-align: center;
+    padding: 20px;
+}
+.Kids_Fashion h2{
+      font-weight: bold;
+    text-decoration-line: underline;
+}
+.Kids_Fashion p{
+     font-size: 20px;
+    font-weight: bold;
+    font-style: italic;
+}
+.kdc{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    padding: 20px;
+    gap: 30px;
+    background:white
+}
+.kid_fa{
+     background: white;
+    box-sizing: 2px 4px 5px black;
+    text-align: center;
+    padding:20px;
+    border-radius: 30px;
+}
+.kid_fa img{
+object-fit: cover;
+height: 400px;
+}
+.kid_fa:hover{
+    transform: translateX(-9px);
+    box-shadow: 0px 2px 5px red;
+}
+.kid_fa p{
+    font-style: normal;
+    font-weight: bold;
+    color: rgb(168, 112, 29);
+}
+.kid_fa span{
+    color: green;
+}
+/* shirts */
+.Shirts_collection{
+    text-align: center;
+    font-weight: bold;
+}
+.Shirts_collection p{
+    font-size: 20px;
+    font-style:italic;
+  }
+  .Shirts_collection h2{
+    text-decoration-line: underline;
+  }
+  .shirts{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    padding: 30px;
+    gap: 20px;
+    background: wheat;
+  }
+  .shirt_list{
+   background: white;
+    box-sizing: 2px 4px 5px black;
+    text-align: center;
+    padding:20px;
+    border-radius: 40px;
+  }
+  .shirt_list img{
+    object-fit:cover;
+    height: 500px;
+  }
+  .shirt_list:hover{
+    transform: translateZ(-10px);
+    box-shadow: 0px 3px 5px cornflowerblue;
+  }
+  .shirt_list span{
+    color: green;
+  }
+  .shirt_list p{
+    font-style: normal;
+  }
+  /* shirts */
+.T-Shirts_collection{
+    text-align: center;
+    font-weight: bold;
+}
+.T-Shirts_collection p{
+    font-size: 20px;
+    font-style:italic;
+  }
+  .T-Shirts_collection h2{
+    text-decoration-line: underline;
+  }
+  .t-shirts{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    padding: 30px;
+    gap: 20px;
+    background: wheat;
+  }
+  .T-shirt_list{
+   background: white;
+    box-sizing: 2px 4px 5px black;
+    text-align: center;
+    padding:20px;
+    border-radius: 40px;
+  }
+  .T-shirt_list img{
+    border-radius: 30px;
+    object-fit:cover;
+    height: 500px;
+  }
+  .T-shirt_list:hover{
+    transform: translateZ(-10px);
+    box-shadow: 0px 3px 5px cornflowerblue;
+  }
+  .T-shirt_list span{
+    color: green;
+  }
+  .T-shirt_list p{
+    font-style: normal;
+  }
+  /* accesssion */
+  .Acc_list{
+    text-align: center;
+    font-weight: bold;
+  }
+  .Axcc{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+padding: 20px;
+gap: 10px;  
+background: wheat;
+}
+.good_look{
+   background: white;
+    box-sizing: 2px 4px 5px black;
+    text-align: center;
+    padding:20px;
+    border-radius: 30px;
+  }
+.good_look img{
+object-fit: cover;
+height: 400px;
+}
+.good_look:hover{
+    transform: translateY(-10px);
+    background: gray;
+}
+.good_look span{
+    color: green;
+}
+/* cart */
+.Item{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.Item img{
+    height: 70px;
+    width:70px;
+    border-radius: 5px;
+}
+table{
+    border: none;
+    width: 60%;
+    margin: auto;
+    border-collapse:separate;
+    background:wheat;
+    border-radius: 10px;
+    overflow:auto;
+}
+thead{
+    background: darkred;
+    color: antiquewhite;
+}
+td ,th{
+    padding: 20px;
+    text-align: center;
+}
+tbody tr{
+    border-bottom: 1px solid red;
+}
+.Remove{
+  background: red;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+.Remove:hover{
+  background: darkred;
+}
+.Item-Qty{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+.Item-Qty button{
+  background: red;
+  border: none;
+  padding: 5px 10px;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  width: 28px;
+  height: 28px;
+}
+.Item-Qty button:hover{
+  background: darkred;
+}
+.Item-Qty span{
+  font-size: 18px;
+  font-weight: bold;
+  text-align: center;
+  min-width: 20px;
+}
+.grand-Total td{
+  font-size: 18px;
+  font-weight: bold;
+}
+.grand-Total button{
+  background: red;
+  border: none;
+  padding: 18px 10px;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+.grand-Total button:hover{
+   background: darkred;
+}
+/* login page */
+.box{
+    /* margin:450px; */ 
+    left: 650px;
+    top: 250px;
+    position:absolute;
+    background-color:sandybrown;
+}
+/* search page */
+.search-box{
+    display: flex;
+    width: 500px;
+    gap: 10px;
+    margin-left: 200px;
+}
+.search-box input:focus{
+    outline: none;
+}
+.search-box input{
+    flex: 1;
+    height: 40px;
+    border: none;
+    padding: 0 20px;
+    border:2px solid red;
+    border-radius: 30px;
+}
+.search-box button{
+    height: 43px;
+    color: white;
+border-radius: 30px;
+    background: red;
+    border: none;
+    padding: 0 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.search-box button:hover{
+    background: darkred;
+}
+/* footer */
+.footer{
+    background-color: black;
+    color: white;
+    padding: 40px;
+}
+.footer-container{
+    display: grid;
+    gap: 30px;
+    grid-template-columns: repeat(5,1fr);
+}
+footer ul{
+    display:block;
+    list-style: none;
+    
+}
+footer a{
+    text-decoration: none;
+    color: #aaa;
+    display: block;
+}
+footer a:hover{
+    color: red;
+}
+.footer-box p{
+    color:#bdbdbd;
+    line-height:1.8;
+    margin-bottom:20px;
+}
+.footer-box h2,h3{
+color: white;
+margin-bottom: 15px;    
+}
+.footer-box span{
+    color: red;
+}
+.footer-bottom{
+    text-align: center;
+    margin-top: 30px;
+    border-top: 1px solid darkgray;
+    padding-top: 20px;
+    font-size: 20px;
+}
+.social-icons a{
+    display: inline-block;
+    font-size: 20px;
+    color: grey;
+    background:black;
+   margin-right: 20px;
+    padding: 10px;
+    border-radius: 50%;
+}
+.social-icons a:hover{
+    color: white;
+    background: red;
+}
+/* adjust size */
+@media(max-width:768px){
+
+    .footer{
+        padding:60px 5%;
+    }
+}
