@@ -714,6 +714,7 @@ padding: 15px;
 .icon-box {
 min-width: 80px;
 }
+/* home */
 .collection{
 justify-content: flex-start;
 overflow-x: auto;
@@ -722,6 +723,31 @@ padding: 15px;
 .our-collect{
     min-width: 80px;
 }
+  /* MENU */
+  nav ul {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+    gap: 12px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+  }
+
+  nav ul li { 
+  width: 100%; 
+  text-align: center; 
+} 
+
+nav ul li a { 
+  display: block; 
+  width: 100%; 
+  padding: 10px; 
+  border-bottom: 1px solid #333; 
+} 
+
+/* shirts */
 .Shirts_collection{
 justify-content: flex-start;
 overflow-x: auto;
