@@ -714,4 +714,11 @@ padding: 15px;
 .icon-box {
 min-width: 80px;
 }
+.collection{justify-content: flex-start;
+overflow-x: auto;
+padding: 15px;
+}
+.our-collect{
+    min-width: 80px;
+}
 }
