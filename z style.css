@@ -56,6 +56,7 @@ nav a.active{
     color:#fff;
     cursor:pointer;
 }
+/* hero section */
 .hero{
     height: 90vh;
     background-image: url(image/zudi.png);
@@ -221,310 +222,14 @@ color: red;
     color: #c1121f;
 }
 /* pants */
-.dr_pants{
- background: #1a1a1a;
- padding: 10px;
- margin-top: 10px;
- text-align: center;
-}
-.dr_pants h2{
-    text-decoration-line: underline;
-    font-size: 28px;
-    font-weight: bold;
-    color: wheat;
-}
-.dr_pants p{
-    margin-top: 4px;
-    font-size: 20px;
-    font-style: oblique;
-    color: white;
-}
-.Drs_Pants{
-    display: grid;
-    grid-template-columns: repeat(3,1fr);
-    gap: 40px;
-    padding: 20px;
-    background: #1a1a1a;
-}
-.pants{
-    background: #111;
-    box-shadow: 2px 4px 5px 6px rebeccapurple;
-    text-align: center;
-    border-radius: 10px;
-    padding: 10px;
-}
-.pants img{
-    height: 400px;
-    object-fit: cover;
-}
-.pants:hover{
-    transform: translateY(-10px);
-    box-shadow: 0px 2px 4px black;
-}
-.pants span{
-    color: green;
-}
-.pants p{
-    font-weight: bold;
-    font-size: 20px;
-}
-/* girls */
-.Lady_collection{
-    text-align: center;
-    padding: 20px;
-}
-.Lady_collection h2{
-    text-decoration-line:underline;
-    font-weight: bold;
-    font-size: 30px;
-}
-.Lady_collection p{
-    margin-top: 7px;
-    font-style: oblique;
-    font-weight: bolder;
-    font-size: 21px;    
-}
-.lady{
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 50px;
-    padding: 20px;
-    background:wheat;
-}
-.fresh_coll{
-    background:white;
-    box-shadow: 2px 5px 4px white;
-    text-align: center;
-    border-radius: 30px;
-    padding: 9px;
-    gap: 10px;
-    /* transition: 0.3s; */
-}
-.fresh_coll img{
-    height: 400px;
-    object-fit: cover;
-}
-.fresh_coll:hover {
-    transform: translateY(-8px);
-    box-shadow: 0px 2px 4px black;   
-}
-.fresh_coll p{
-     font-weight: bold;
-    font-size: 20px;
-}
-.fresh_coll span{
-    color: rgb(43, 164, 43);
-}
+/* Womens */
 /* Mens */
-.Mens_Fashion{
-    text-align: center;
-    padding: 20px;
-     background:#1a1a1a; 
-}
-.Mens_Fashion h2{
-    font-weight: bold;
-    text-decoration-line: underline;
-    color: white;
-}
-.Mens_Fashion p{
-    font-size: 20px;
-    font-weight: bold;
-    font-style: italic;
-    color: red;
-    padding-bottom: 10px;
-}
-.Men_list{
-    display: grid;
-    grid-template-columns: repeat(3,1fr);
-    padding: 20px;
-    gap: 30px;
-    background: #1a1a1a;
-    border-radius: 10px;
-}
-.Mens_cloth{
-    /* background: white; */
-    color:#0c0c0c;
-    box-sizing: 2px 4px 5px black;
-    text-align: center;
-    padding:20px;
-    border-radius: 30px;
-}
-.Mens_cloth img{
-    object-fit: cover;
-    height :400px;
-}
-.Mens_cloth:hover{
-    transform:translatey(-8px);
-    box-shadow: 0px 2px 4px red;
-}
-.Mens_cloth p{
-    font-style: normal;
-    color:darkred;
-}
-.Mens_cloth:hover p {
-    color:rgb(162, 54, 54);
-}
-.Mens_cloth span{
-    color: green;
-}
 /* kids fashion */
-.Kids_Fashion{
-     text-align: center;
-    padding: 20px;
-}
-.Kids_Fashion h2{
-      font-weight: bold;
-    text-decoration-line: underline;
-}
-.Kids_Fashion p{
-     font-size: 20px;
-    font-weight: bold;
-    font-style: italic;
-}
-.kdc{
-    display: grid;
-    grid-template-columns: repeat(3,1fr);
-    padding: 20px;
-    gap: 30px;
-    background:wheat;
-}
-.kid_fa{
-     background: white;
-    box-sizing: 2px 4px 5px black;
-    text-align: center;
-    padding:20px;
-    border-radius: 30px;
-}
-.kid_fa img{
-object-fit: cover;
-height: 400px;
-}
-.kid_fa:hover{
-    transform: translateX(-9px);
-    box-shadow: 0px 2px 5px red;
-}
-.kid_fa p{
-    font-style: normal;
-    font-weight: bold;
-    color: rgb(168, 112, 29);
-}
-.kid_fa span{
-    color: green;
-}
+/*  */
 /* shirts */
-.Shirts_collection{
-    text-align: center;
-    font-weight: bold;
-}
-.Shirts_collection p{
-    font-size: 20px;
-    font-style:italic;
-  }
-  .Shirts_collection h2{
-    text-decoration-line: underline;
-  }
-  .shirts{
-    display: grid;
-    grid-template-columns: repeat(3,1fr);
-    padding: 30px;
-    gap: 20px;
-    background: wheat;
-  }
-  .shirt_list{
-   background: white;
-    box-sizing: 2px 4px 5px black;
-    text-align: center;
-    padding:20px;
-    border-radius: 40px;
-  }
-  .shirt_list img{
-    object-fit:cover;
-    height: 500px;
-  }
-  .shirt_list:hover{
-    transform: translateZ(-10px);
-    box-shadow: 0px 3px 5px cornflowerblue;
-  }
-  .shirt_list span{
-    color: green;
-  }
-  .shirt_list p{
-    font-style: normal;
-  }
   /* shirts */
-.T-Shirts_collection{
-    text-align: center;
-    font-weight: bold;
-}
-.T-Shirts_collection p{
-    font-size: 20px;
-    font-style:italic;
-  }
-  .T-Shirts_collection h2{
-    text-decoration-line: underline;
-  }
-  .t-shirts{
-    display: grid;
-    grid-template-columns: repeat(3,1fr);
-    padding: 30px;
-    gap: 20px;
-    background: wheat;
-  }
-  .T-shirt_list{
-   background: white;
-    box-sizing: 2px 4px 5px black;
-    text-align: center;
-    padding:20px;
-    border-radius: 40px;
-  }
-  .T-shirt_list img{
-    border-radius: 30px;
-    object-fit:cover;
-    height: 500px;
-  }
-  .T-shirt_list:hover{
-    transform: translateZ(-10px);
-    box-shadow: 0px 3px 5px cornflowerblue;
-  }
-  .T-shirt_list span{
-    color: green;
-  }
-  .T-shirt_list p{
-    font-style: normal;
-  }
   /* accesssion */
-  .Acc_list{
-    text-align: center;
-    font-weight: bold;
-  }
-  .Axcc{
-    display: grid;
-    grid-template-columns: repeat(3,1fr);
-padding: 20px;
-gap: 10px;  
-background: #1a1a1a;
-}
-.Axcc h3{
-    text-align: left;
-}
-.good_look{
-   background: #111;
-    box-sizing: 2px 4px 5px black;
-    text-align: center;
-    padding:20px;
-    border-radius: 30px;
-  }
-.good_look img{
-object-fit: cover;
-height: 400px;
-}
-.good_look:hover{
-    transform: translateY(-10px);
-    background: gray;
-}
-.good_look span{
-    color: green;
-}
+  
 /* cart */
 .CART{
     background: #1a1a1a;
@@ -948,34 +653,16 @@ nav ul li a{
     padding:15px;
 }
 /* home */
-    .category-list,
-    .collection,
-    .Drs_Pants,
-    .lady,
-    .Men_list,
-    .kdc,
-    .shirts,
-    .t-shirts,
-    .Axcc,
+    .shoe-grid
     .footer-container {
         grid-template-columns: 1fr;
     }
-
-    .category-list {
-        justify-content: center;
+    .shoe-card img{
+        height:320px;
     }
 
-    .our-collect img,
-    .pants img,
-    .fresh_coll img,
-    .Mens_cloth img,
-    .kid_fa img,
-    .shirt_list img,
-    .T-shirt_list img,
-    .good_look img {
-        width: 100%;
-        height: auto;
-        max-height: 420px;
+    .collection{
+        grid-template-columns:repeat(2,1fr);
     }
 
     .search-box {
