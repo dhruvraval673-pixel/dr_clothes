@@ -127,16 +127,6 @@ color: red;
     box-shadow: 2px 4px 5px black;
 }
 /* home page */
-
-
-
-.head{
-    text-align: center;
-    margin-top: 30px;
-    font-size: 40px;
-    font-weight: bold;
-    background: #1a1a1a;
-}
 .collection{
     display: grid;
     grid-template-columns: repeat(3,1fr);
@@ -166,21 +156,38 @@ color: red;
     box-shadow: 0px 2px 4px black;
 }
 .category-list{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 25px;
-    flex-wrap: wrap;
-    margin: 30px 0;
-    background: #1a1a1a;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:25px;
+    flex-wrap:wrap;
+    background:#1a1a1a;
+    padding:20px 0;
 }
 
+.head{
+    background: #fff;
+    text-align: center;
+    padding: 12px 0;
+    margin: 0;
+    font-size: 50px;
+    font-weight: bold;
+}
+
+.head h2{
+    margin: 0;
+    color: #000;
+}
+
+.head span{
+    color: red;
+}
 .icons-box{
     width: 120px;
     text-align: center;
     cursor: pointer;
     transition: 0.3s ease;
-    background: #111;
+    /* background: red; */
 }
 
 .icons-box img{
@@ -195,11 +202,12 @@ color: red;
 
 .icons-box p{
     margin-top: 12px;
+    
 }
 
 .icons-box a{
     text-decoration: none;
-    color: #000;
+    color: white;
     font-weight: 600;
     font-size: 18px;
 }
@@ -494,10 +502,13 @@ height: 400px;
     grid-template-columns: repeat(3,1fr);
 padding: 20px;
 gap: 10px;  
-background: wheat;
+background: #1a1a1a;
+}
+.Axcc h3{
+    text-align: left;
 }
 .good_look{
-   background: white;
+   background: #111;
     box-sizing: 2px 4px 5px black;
     text-align: center;
     padding:20px;
@@ -660,27 +671,32 @@ tbody tr{
     box-shadow: 0 0 8px rgba(208, 45, 8, 0.3);
 }
 .box a{
-    color: #404995;
+    color: white;
     text-decoration: none;
+    margin-top: 40px;
 }
-.box a:hover{
-    color: #804215;
-    text-decoration: underline;
+.box p{
+    margin-top: 20px;
 }
-.box button{
+/* .box a:hover{
+    /* color: #804215;
+    text-decoration: underline; */
+.login-btn{
     background-color: #da4e33;
     border: none;
+    text-decoration: none;
     padding: 10px 30px;
     border-radius: 30px;
     color: white;
     font-weight: bold;
     font-size: 16px;
-    margin:10px 0px 20px;
+    /* margin:20px 0px 20px; */
     width: 40%;
     cursor: pointer;
 }
-.box button:hover{
+.login-btn:hover{
     background-color: #a33716;
+    text-decoration: none;
 }
 /* auth-nav */
 .navbar {
@@ -695,7 +711,7 @@ tbody tr{
 
 
 }
-/* search page */
+/* search design */
 .search-box{
     display: flex;
     width: 500px;
@@ -726,7 +742,7 @@ border-radius: 30px;
 .search-box button:hover{
     background: darkred;
 }
-/* Shoes */
+/* Shoes and all files*/
 .shoes-section{
     width:100%;
     padding:70px 8%;
@@ -772,15 +788,16 @@ border-radius: 30px;
     border-radius:15px;
     overflow:hidden;
     transition:.3s;
+    text-align: center;
 }
 .shoe-card p{
     color: white;
-    text-align: center;
+    /* text-align: center; */
     margin-bottom: 20px;
 }
 .shoe-card span{
     color: green;
-    margin-left: 44%;
+    /* margin-left: 44%; */
     
     /* align-items:flex-start; */
 }
@@ -972,4 +989,15 @@ nav ul li a{
         display: block;
         overflow-x: auto;
     }
+    .terms-section{
+        padding: 30px 20px;
+    }
+}
+.terms-section{
+    width: 100%;
+    min-height: 100vh;
+    background: #1a1a1a;
+    padding: 60px 10%;
+    color: #fff;
+    background-image: url(image/bbb.jpg);
 }
