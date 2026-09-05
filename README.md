@@ -162,43 +162,43 @@ Screenshots of the completed website are stored in the `ss` folder.
 
 ### 1. Home Page
 
-![Home Page](ss/Home.png)
+![Home Page](ss/01-Home%20.png)
 
 ### 2. Our Design
 
-![Our Design](ss/Our%20Design.png)
+![Our Design](ss/02-Our%20Design.png)
 
 ### 3. Trending Collection
 
-![Trending Collection](ss/Trending%20Collection.png)
+![Trending Collection](ss/03-Trending%20Collection.png)
 
 ### 4. Men's Collection
 
-![Men's Collection](ss/Men%27s%20collection.png)
+![Men's Collection](ss/04-Men's%20collection.png)
 
 ### 5. Women's Collection
 
-![Women's Collection](ss/Women%27s%20Collection.png)
+![Women's Collection](ss/05-Women's%20Collection.png)
 
 ### 6. Kids' Collection
 
-![Kids' Collection](ss/Kid%27s%20Collection.png)
+![Kids' Collection](ss/06-Kid's%20Collection.png)
 
 ### 7. Shoes
 
-![Shoes](ss/Shoes.png)
+![Shoes](ss/07-Shoes.png)
 
 ### 8. Accessories
 
-![Accessories](ss/Accession.png)
+![Accessories](ss/08-Accession.png)
 
 ### 9. Cart
 
-![Cart](ss/Cart.png)
+![Cart](ss/09-Cart.png)
 
 ### 10. Login
 
-![Login](ss/Login.png)
+![Login](ss/10-Login.png)
 ## 📱 Responsive Design
 
 The website includes responsive styling to improve the layout on different screen sizes.
