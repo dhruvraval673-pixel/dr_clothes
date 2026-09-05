@@ -20,7 +20,7 @@ nav div{
  justify-content: space-between; 
  background-color: black;
  padding: 10px 30px;  
- align-items:center;
+ align-items:center     ;
 }
 ul{
     display: flex;
